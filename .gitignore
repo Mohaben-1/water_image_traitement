@@ -1,0 +1,17 @@
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Backend runtime folders
+backend-riwa/uploads/
+backend-riwa/__pycache__/
+
+# Frontend generated folders
+frontend-riwa/node_modules/
+frontend-riwa/dist/
+frontend-riwa/.env
